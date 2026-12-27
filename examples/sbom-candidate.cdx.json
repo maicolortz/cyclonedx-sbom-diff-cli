@@ -1,0 +1,8 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "components": [
+    { "name": "util-core", "version": "1.1.0", "licenses": [{ "license": { "id": "MIT" } }] },
+    { "name": "sync-lib", "version": "2.0.0", "licenses": [{ "license": { "id": "GPL-3.0-only" } }] }
+  ]
+}

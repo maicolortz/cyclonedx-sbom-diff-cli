@@ -1,0 +1,7 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "components": [
+    { "name": "util-core", "version": "1.0.0", "licenses": [{ "license": { "id": "MIT" } }] }
+  ]
+}
